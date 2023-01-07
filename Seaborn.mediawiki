@@ -35,7 +35,7 @@ sns.distplot(tips['total_bill'])
 Out[7]:
 <matplotlib.axes._subplots.AxesSubplot at 0x7f4e1f0f3898>
  
-https://user-images.githubusercontent.com/121509033/211155850-de9f0927-eddb-47cd-9f09-bc794c68da59.png
+'![image](https://user-images.githubusercontent.com/121509033/211155850-de9f0927-eddb-47cd-9f09-bc794c68da59.png)'
 
 parametras kde gali nuimti lijiną, o parametras bins padidinti stulpelių skaičių.
 In [8]:
@@ -43,7 +43,7 @@ sns.distplot(tips['total_bill'], kde=False, bins=20)
 Out[8]:
 <matplotlib.axes._subplots.AxesSubplot at 0x7f4e1ed27518>
  
-![image](https://user-images.githubusercontent.com/121509033/211155867-f20e1d40-b989-4b47-b742-2aa4a6b56bee.png)
+'![image](https://user-images.githubusercontent.com/121509033/211155867-f20e1d40-b989-4b47-b742-2aa4a6b56bee.png)'
 
 Matome kad dažniausiai sąskaitos išrašomos tarp 10 ir 20$.
 .jointplot()
