@@ -35,7 +35,7 @@ sns.distplot(tips['total_bill'])
 Out[7]:
 <matplotlib.axes._subplots.AxesSubplot at 0x7f4e1f0f3898>
  
-![image](https://user-images.githubusercontent.com/121509033/211155850-de9f0927-eddb-47cd-9f09-bc794c68da59.png)
+https://user-images.githubusercontent.com/121509033/211155850-de9f0927-eddb-47cd-9f09-bc794c68da59.png
 
 parametras kde gali nuimti lijiną, o parametras bins padidinti stulpelių skaičių.
 In [8]:
